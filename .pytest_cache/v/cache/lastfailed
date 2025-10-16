@@ -1,0 +1,3 @@
+{
+  "tests/test_libro.py::test_inmutabilidad_frozen": true
+}
